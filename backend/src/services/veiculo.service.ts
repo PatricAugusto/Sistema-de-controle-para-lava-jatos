@@ -3,7 +3,10 @@ import { TipoVeiculo } from '../generated/prisma/client';
 
 export const veiculoService = {
   criar: (placa: string, tipo: TipoVeiculo, clienteId: string, modelo?: string) => {
-    return veiculoRepository.criar({ placa: placa.toUpperCase(), tipo, modelo, clienteId });
+    const data = modelo === undefined
+      ? { placa: placa.toUpperCase(), tipo, clienteId }
+      : { placa: placa.toUpperCase(), tipo, modelo, clienteId };
+    return veiculoRepository.criar(data);
   },
   listar: () => veiculoRepository.listar(),
   buscarPorId: (id: string) => veiculoRepository.buscarPorId(id),

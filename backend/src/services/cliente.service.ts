@@ -2,7 +2,7 @@ import { clienteRepository } from '../repositories/cliente.repository';
 
 export const clienteService = {
   criar: (nome: string, telefone?: string) => {
-    return clienteRepository.criar({ nome, telefone });
+    return clienteRepository.criar(telefone === undefined ? { nome } : { nome, telefone });
   },
   listar: () => clienteRepository.listar(),
   buscarPorId: (id: string) => clienteRepository.buscarPorId(id),

@@ -10,7 +10,7 @@ export const atendimentoRepository = {
 
   listar: (status?: StatusAtendimento) => {
     return prisma.atendimento.findMany({
-      where: status ? { status } : undefined,
+      ...(status ? { where: { status } } : {}),
       include: {
         veiculo: { include: { cliente: true } },
         itens: { include: { itemServico: true } },

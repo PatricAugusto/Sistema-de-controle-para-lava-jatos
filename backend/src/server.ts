@@ -18,6 +18,10 @@ app.use('/api', routes);
 
 const PORT = process.env.PORT || 3333;
 
-app.listen(PORT, () => {
-  console.log(`🚗 Servidor rodando na porta ${PORT}`);
-});
+export { app };
+
+if (process.env.NODE_ENV !== 'test') {
+  app.listen(PORT, () => {
+    console.log(`🚗 Servidor rodando na porta ${PORT}`);
+  });
+}
