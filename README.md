@@ -308,15 +308,3 @@ Prefixos utilizados: `feat` (nova funcionalidade), `fix` (correção), `chore` (
 
 ---
 
-## Roadmap
-
-- [x] Estrutura do repositório e versionamento
-- [x] Setup do backend (Node + Express + TypeScript)
-- [x] PostgreSQL + Prisma + schema inicial
-- [x] CRUD de clientes, veículos e atendimentos (entrada/saída/itens/finalização)
-- [ ] CRUD de itens de serviço + despesas
-- [ ] Endpoints de dashboard (faturamento x despesas, ticket médio)
-- [ ] Setup do frontend (Next + TS + styled-components)
-- [ ] Telas de cadastro
-- [ ] Dashboard visual
-- [ ] Ajustes finais e testes end-to-end
